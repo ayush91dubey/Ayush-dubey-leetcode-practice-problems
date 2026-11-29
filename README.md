@@ -67,6 +67,7 @@ HII ,Here you get the best solution of leetcode  question
 ## Math
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/0029-divide-two-integers) |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/3558-number-of-ways-to-assign-edge-weights-i) |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/3559-number-of-ways-to-assign-edge-weights-ii) |
 ## Dynamic Programming
@@ -76,6 +77,7 @@ HII ,Here you get the best solution of leetcode  question
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/0029-divide-two-integers) |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/3559-number-of-ways-to-assign-edge-weights-ii) |
 ## String
 |  |
