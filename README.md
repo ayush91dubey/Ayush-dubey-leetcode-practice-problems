@@ -11,6 +11,7 @@ HII ,Here you get the best solution of leetcode  question
 | [0033-search-in-rotated-sorted-array](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/0033-search-in-rotated-sorted-array) |
 | [0041-first-missing-positive](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/0041-first-missing-positive) |
 | [0051-n-queens](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/0051-n-queens) |
+| [0189-rotate-array](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/0189-rotate-array) |
 | [1267-count-servers-that-communicate](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/1267-count-servers-that-communicate) |
 | [1882-process-tasks-using-servers](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/1882-process-tasks-using-servers) |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/3559-number-of-ways-to-assign-edge-weights-ii) |
@@ -42,6 +43,7 @@ HII ,Here you get the best solution of leetcode  question
 |  |
 | ------- |
 | [0018-4sum](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/0018-4sum) |
+| [0189-rotate-array](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/0189-rotate-array) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Sorting
 |  |
@@ -68,6 +70,7 @@ HII ,Here you get the best solution of leetcode  question
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/0029-divide-two-integers) |
+| [0189-rotate-array](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/0189-rotate-array) |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/3558-number-of-ways-to-assign-edge-weights-i) |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/3559-number-of-ways-to-assign-edge-weights-ii) |
 ## Dynamic Programming
