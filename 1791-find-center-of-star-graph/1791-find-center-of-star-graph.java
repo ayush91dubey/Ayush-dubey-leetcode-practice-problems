@@ -1,20 +1,16 @@
 class Solution {
     public int findCenter(int[][] edges) {
-        int n=edges.length+1;
-        int[] arr= new int[n+1];
-        for(int i=0;i<edges.length;i++){  //using two for loops 
-            int u=edges[i][0];
-            int v=edges[i][1];
+        int u=edges[0][0];
 
-            arr[u]++;
-            arr[v]++;
+        int v =edges[0][1];
+
+        if(u==edges[1][0] || u==edges[1][1]){ 
+            return u;
         }
-        for(int i=0;i<=n;i++){
-            if(arr[i]==n-1)
-            return i;
-        }
-        return -1;
-        // time complexity is O(N)
-        
+            else{
+           return v; 
+            }
+            //time complexity of this code is O(1) :)
+      
     }
 }
