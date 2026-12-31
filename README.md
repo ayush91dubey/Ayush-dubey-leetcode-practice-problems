@@ -127,4 +127,8 @@ HII ,Here you get the best solution of leetcode  question
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/0051-n-queens) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
