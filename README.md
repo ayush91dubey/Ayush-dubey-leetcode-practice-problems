@@ -74,6 +74,7 @@ HII ,Here you get the best solution of leetcode  question
 | ------- |
 | [0029-divide-two-integers](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/0029-divide-two-integers) |
 | [0189-rotate-array](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/0189-rotate-array) |
+| [1927-sum-game](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/1927-sum-game) |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/3558-number-of-ways-to-assign-edge-weights-i) |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/3559-number-of-ways-to-assign-edge-weights-ii) |
 ## Dynamic Programming
@@ -90,6 +91,7 @@ HII ,Here you get the best solution of leetcode  question
 | ------- |
 | [0006-zigzag-conversion](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/0008-string-to-integer-atoi) |
+| [1927-sum-game](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/1927-sum-game) |
 | [3838-weighted-word-mapping](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/3838-weighted-word-mapping) |
 ## Simulation
 |  |
@@ -131,4 +133,12 @@ HII ,Here you get the best solution of leetcode  question
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/1791-find-center-of-star-graph) |
+## Greedy
+|  |
+| ------- |
+| [1927-sum-game](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/1927-sum-game) |
+## Game Theory
+|  |
+| ------- |
+| [1927-sum-game](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/1927-sum-game) |
 <!---LeetCode Topics End-->
