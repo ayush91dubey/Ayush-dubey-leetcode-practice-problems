@@ -121,6 +121,7 @@ HII ,Here you get the best solution of leetcode  question
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/0033-search-in-rotated-sorted-array) |
+| [0278-first-bad-version](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/0278-first-bad-version) |
 ## Backtracking
 |  |
 | ------- |
@@ -141,4 +142,8 @@ HII ,Here you get the best solution of leetcode  question
 |  |
 | ------- |
 | [1927-sum-game](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/1927-sum-game) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ayush91dubey/Ayush-dubey-leetcode-practice-problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
